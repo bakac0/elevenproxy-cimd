@@ -2,7 +2,7 @@
   "client_id": "https://bakac0.github.io/elevenproxy-cimd/cimd-client.json",
   "client_name": "ElevenProxy",
   "client_uri": "http://localhost:8787/",
-  "redirect_uris": ["http://localhost:8788/callback"],
+  "redirect_uris": ["http://localhost:8788/callback", "https://elevenproxy.bakac0.nas/oauth/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none",
