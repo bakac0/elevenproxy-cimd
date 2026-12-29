@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/bakac0/elevenproxy-cimd/cimd-client.json",
+  "client_id": "https://bakac0.github.io/elevenproxy-cimd/cimd-client.json",
   "client_name": "ElevenProxy",
   "client_uri": "http://localhost:8787/",
   "redirect_uris": ["http://localhost:8788/callback"],
